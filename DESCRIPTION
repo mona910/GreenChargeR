@@ -1,0 +1,24 @@
+Package: GreenChargeR
+Type: Package
+Title: EV Charging Station Monitoring Package
+Version: 0.1.0
+Authors@R:
+    person(
+      given = "Syifa Nabila",
+      family = "Motumona",
+      role = c("aut", "cre"),
+      email = "24611064@students.uii.ac.id"
+    )
+Description: R package untuk menerima data penggunaan energi,
+    memantau konsumsi energi, mengelola tarif pengisian,
+    menghitung Key Performance Indicators (KPI),
+    memprediksi kebutuhan energi, serta menghasilkan
+    laporan operasional stasiun pengisian kendaraan listrik.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports:
+    readr,
+    stats
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0
