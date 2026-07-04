@@ -19,6 +19,13 @@ data <- receive_energy_data("ev_data.csv")
 # Menampilkan data
 head(data)
 
+# Login operator
+
+login <- login_operator("operator01", "green123")
+
+# Menampilkan hasil login
+
+login
 # Monitoring penggunaan energi
 monitor_energy(data)
 
@@ -33,3 +40,9 @@ station_kpi(data)
 
 # Prediksi kebutuhan energi
 predict_energy(data)
+
+?receive_energy_data
+?monitor_energy
+?manage_tariff
+?station_kpi
+?predict_energy
